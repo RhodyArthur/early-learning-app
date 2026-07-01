@@ -1,0 +1,17 @@
+@if (activity(); as currentActivity) {
+  @switch (currentActivity.type) {
+    @case ('tap-letter') {
+      <app-tap-letter [activity]="currentActivity" (answered)="onAnswered($event)" />
+    }
+    @case ('rhyme-pick') {
+      <app-match-sound [activity]="currentActivity" (answered)="onAnswered($event)" />
+    }
+    @case ('count-objects') {
+      <app-count-objects [activity]="currentActivity" (answered)="onAnswered($event)" />
+    }
+    @case ('emotion-pick') {
+      <app-emotion-pick [activity]="currentActivity" (answered)="onAnswered($event)" />
+    }
+    @default {}
+  }
+}
