@@ -24,14 +24,12 @@ describe('AdaptiveService', () => {
   const makeActivity = (id: string): Activity => ({
     id,
     type: 'tap-letter',
-    promptText: `prompt-${id}`,
-    promptAudio: `audio-${id}.mp3`,
+    promptSpeak: `prompt-${id}`,
     correctAnswer: 'a',
     choices: ['a', 'b', 'c'],
     feedback: {
-      correctText: 'Great job!',
-      correctAudio: 'correct.mp3',
-      incorrectAudio: 'incorrect.mp3',
+      correctSpeak: 'Great job!',
+      incorrectSpeak: 'Try again',
     },
   });
 
